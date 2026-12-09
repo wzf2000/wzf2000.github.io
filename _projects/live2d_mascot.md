@@ -3,7 +3,7 @@ layout: page
 title: WordPress Live2D Mascot
 description: Switchable, interactive, reading-aware Live2D mascot plugin for WordPress
 img: assets/img/projects/live2d_hero.svg
-importance: 3
+importance: 5
 category: engineering
 related_publications: false
 ---

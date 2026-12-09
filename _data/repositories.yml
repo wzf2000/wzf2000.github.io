@@ -21,6 +21,8 @@ github_repos:
   - wzf2000/THULearning
 
 github_engineering_repos:
+  - wzf2000/pagenest-drive
+  - wzf2000/pagenest-gallery
   - wzf2000/PageNest
   - wzf2000/MarkBridge
   - wzf2000/PageNest-Compatibility
@@ -79,6 +81,18 @@ github_repos_meta:
     language_color: "#f34b7d"
     stars: 53
     forks: 10
+  wzf2000/pagenest-drive:
+    description: "Self-hosted modern file & knowledge workbench (Go + React) — live at pan.wzf2000.top"
+    language: Go
+    language_color: "#00ADD8"
+    stars: 0
+    forks: 0
+  wzf2000/pagenest-gallery:
+    description: "Self-hosted PHP 8.2 + SQLite image & media gallery (Zero-Build Native ESM) — live at img.wzf2000.top"
+    language: PHP
+    language_color: "#4F5D95"
+    stars: 0
+    forks: 0
   wzf2000/PageNest:
     description: "A reading-focused WordPress theme for technical notes and thoughtful writing."
     language: CSS

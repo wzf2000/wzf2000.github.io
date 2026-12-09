@@ -3,7 +3,7 @@ layout: page
 title: MarkBridge
 description: Bidirectional Markdown and WordPress Gutenberg block editor bridge with paired revisions and MathJax
 img: assets/img/projects/markbridge_hero.svg
-importance: 2
+importance: 4
 category: engineering
 related_publications: false
 ---

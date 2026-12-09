@@ -3,7 +3,7 @@ layout: page
 title: PageNest
 description: A reading-focused standalone WordPress theme for technical notes, topics, and long-form writing
 img: assets/img/projects/pagenest_home.png
-importance: 1
+importance: 3
 category: engineering
 related_publications: false
 ---

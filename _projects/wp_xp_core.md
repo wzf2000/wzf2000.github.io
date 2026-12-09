@@ -3,7 +3,7 @@ layout: page
 title: WP XP Core
 description: Event-ledger experience points, configurable level curves, and bounded activity rewards for WordPress
 img: assets/img/projects/wpxp_hero.svg
-importance: 4
+importance: 6
 category: engineering
 related_publications: false
 ---
