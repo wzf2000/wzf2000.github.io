@@ -8,16 +8,10 @@ category: engineering
 related_publications: false
 ---
 
-**WordPress Live2D Mascot** brings user-supplied Cubism Live2D characters to WordPress with rich interactive controls while respecting reading focus and asset licensing boundaries.
+**WordPress Live2D Mascot** (v3.13.5) lets WordPress site owners host user-supplied Cubism Live2D characters with interactive motions, favorites, and customizable canvas positioning—while automatically yielding screen space during focused reading and maintaining strict third-party asset licensing boundaries.
 
-### Key Features
-
-- **Character Switching & Interactive Controls**: Visitors can preview, switch, search, and favorite characters, trigger motions, expressions, and custom quick actions, drag or snap the canvas to screen edges, and adjust size via mouse or keyboard.
-- **Reading-Aware Behavior**: Automatically pauses and hides the mascot and floating controls when readers open dialogs, comment panels, or immersive reading chapters so it never obstructs long-form content.
-- **Voluntary Preference Sync & Performance**: Persists preferences locally by default with opt-in account sync and conflict resolution; externalizes static character catalogs to content-hashed JSON files to keep inline HTML lean and cacheable.
-- **Clean Licensing & Admin Lifecycle**: Ships without bundled Cubism Core or third-party models; provides structured admin import, same-ID updates, version rollback, recycle bin, storage reports, and local diagnostics.
-
-Source code and releases are available at [https://github.com/wzf2000/wordpress-live2d-mascot](https://github.com/wzf2000/wordpress-live2d-mascot).
+- **GitHub Repository**: [https://github.com/wzf2000/wordpress-live2d-mascot](https://github.com/wzf2000/wordpress-live2d-mascot) · **Releases**: [v3.13.5 ZIP](https://github.com/wzf2000/wordpress-live2d-mascot/releases)
+- **Requirements**: PHP 8.2+, `ZipArchive`, writable `uploads/` (GD optional for thumbnails)
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
@@ -25,8 +19,14 @@ Source code and releases are available at [https://github.com/wzf2000/wordpress-
     </div>
 </div>
 <div class="caption">
-    WordPress Live2D Mascot character preview and interactive widget showcase.
+    Character preview and interactive mascot showcase (models are supplied separately by site administrators).
 </div>
+
+---
+
+### Reading-Aware Interaction Lifecycle
+
+The plugin follows a consent-first, reading-aware workflow: administrators import licensed runtime and model packages, visitors opt in to display and preview characters, and the mascot automatically pauses/hides when dialogs, comment panels, or immersive reading chapters open:
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
@@ -34,5 +34,25 @@ Source code and releases are available at [https://github.com/wzf2000/wordpress-
     </div>
 </div>
 <div class="caption">
-    Consent-first display and reading-aware interaction lifecycle.
+    End-to-end lifecycle: licensed asset import → visitor consent → preview & switch → automatic pause during focused reading.
 </div>
+
+---
+
+### Feature Highlights
+
+| Experience                             | Details                                                                                                                                                                                                                                             |
+| :------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Character Discovery & Favorites**    | Search, preview-before-switch, local favorites, random favorite selection, recent character history, and per-character pinned quick actions (up to 3 shortcuts stored locally).                                                                     |
+| **Canvas Positioning & Accessibility** | Drag via off-canvas handle, snap to left/right screen edges or place freely, resize, and move/reset via keyboard; graceful failure diagnostics with one-click texture reload and fallback recovery.                                                 |
+| **Reading-Aware Auto-Hide & Themes**   | Adapts to standalone WordPress and PageNest light/dark themes; automatically collapses during PageNest reading chapters, dialogs, comment drawers, and compact landscape viewports.                                                                 |
+| **Performance & Admin Lifecycle**      | Externalizes static character catalogs to content-hashed `uploads/wzf-mascot/catalog-*.json` files (with automatic inline fallback); provides versioned same-ID updates, rollback, recycle bin, storage quotas, and opt-in account preference sync. |
+
+---
+
+### 4-Step Setup Guide
+
+1. **Install Plugin**: Download `wordpress-live2d-mascot-<version>.zip` from [Releases](https://github.com/wzf2000/wordpress-live2d-mascot/releases) and upload via **WordPress Admin → Plugins → Add New**.
+2. **Import Cubism Core**: Open **Settings → Live2D Mascot**, obtain the official **Live2D Web 5 R5 Core** (`live2dcubismcore.min.js`) from the Live2D SDK site, upload it, and confirm usage rights (verified against a fixed release checksum).
+3. **Import Character Models**: Package a single Cubism `model3` runtime ZIP from official samples or your own licensed models, then import it with ID, name, attribution, and source metadata.
+4. **Verify on Frontend**: Click **Show Mascot → Accept & Display**, test character preview and quick actions, and optionally configure default edge-snapping or mobile opt-in rules.

@@ -5,7 +5,7 @@ permalink: /projects/
 description: Some projects I've worked on.
 nav: true
 nav_order: 2
-display_categories: [work, engineering, course]
+display_categories: [research, engineering, course]
 horizontal: false
 ---
 

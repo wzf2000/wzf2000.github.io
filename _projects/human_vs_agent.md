@@ -4,17 +4,19 @@ title: Human vs. Agent
 description: Systematic comparison of real human users and LLM-simulated users in task-oriented conversations (SIGIR-AP 2025)
 img: assets/img/publication_preview/HumanVsAgent.png
 importance: 3
-category: work
+category: research
 related_publications: true
+mermaid:
+  enabled: true
+  zoomable: false
 ---
 
-Large language models are increasingly deployed as simulated users to generate synthetic dialogue data and evaluate conversational systems, yet how closely LLM-simulated users mirror real human behavior remains poorly understood.
+Large language models are widely deployed as simulated users to generate synthetic dialogue corpora and evaluate conversational recommender systems, yet how faithfully LLM-simulated users mirror real human behavior has remained under-explored.
 
-In **Human vs. Agent in Task-Oriented Conversations** {% cite wang2025human %}, we conduct a systematic comparison between real human users and LLM-based user simulation agents under identical task conditions:
+In **Human vs. Agent in Task-Oriented Conversations** {% cite wang2025human %}, we conduct the first systematic, controlled comparison between real human users and LLM user-simulation agents across identical task scenarios, releasing both the parallel conversation datasets and the `RecUserSim` simulator framework.
 
-- **Multi-Dimensional Analysis Framework**: Evaluates user behavior across 3 core aspects (**Conversation Strategy**, **Interaction Style**, and **Conversation Evaluation**) and 10 fine-grained behavioral dimensions.
-- **Empirical Findings**: Uncovers substantial discrepancies between LLM agents and real users in problem-solving strategies, engagement, context dependency, feedback polarity, language style, and hallucination awareness, while identifying dimensions where they align.
-- **Open Dataset & Simulator Framework**: Releases real-human and LLM-agent conversation datasets along with the `RecUserSim` framework at [https://github.com/wzf2000/RecLLMSim/tree/Human_Vs_Agent](https://github.com/wzf2000/RecLLMSim/tree/Human_Vs_Agent).
+- **Paper (SIGIR-AP 2025)**: [ACM PDF](https://dl.acm.org/doi/pdf/10.1145/3767695.3769490) · [arXiv:2509.17619](https://arxiv.org/abs/2509.17619)
+- **GitHub Repository & Dataset**: [https://github.com/wzf2000/RecLLMSim/tree/Human_Vs_Agent](https://github.com/wzf2000/RecLLMSim/tree/Human_Vs_Agent)
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
@@ -22,5 +24,56 @@ In **Human vs. Agent in Task-Oriented Conversations** {% cite wang2025human %}, 
     </div>
 </div>
 <div class="caption">
-    Overview of the multi-dimensional comparison between real human users and LLM-simulated users {% cite wang2025human %}.
+    Overview of the multi-dimensional comparison between real human users and LLM-simulated users across identical task-oriented scenarios {% cite wang2025human %}.
 </div>
+
+---
+
+### Controlled Comparison Protocol & 10-Dimension Taxonomy
+
+Both real human participants and LLM-simulated agents interact with the same conversational assistant under matched task descriptions and user preference profiles, followed by multi-dimensional behavioral annotation:
+
+```mermaid
+flowchart LR
+    CTX["Matched Task Context & User Preference Profile"] --> H["Real Human Users (real_human_user / human_exp_V2)"]
+    CTX --> A["LLM Simulated Agents (RecUserSim / LLM_agent_user)"]
+    H --> SYS["Conversational Assistant LLM"]
+    A --> SYS
+    SYS --> EVAL["3-Aspect, 10-Dimension Analysis (user_behavior & statistics)"]
+```
+
+| Core Aspect                 | Evaluated Behavioral Dimensions                                                  | Key Takeaway                                                                                                    |
+| :-------------------------- | :------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------- |
+| **Conversation Strategy**   | All-in-one vs. Step-by-step, Question Broadness, Breadth-First vs. Depth-First   | Significant gaps in query decomposition & broadness; closer alignment on breadth- vs. depth-first exploration.  |
+| **Interaction Style**       | User Engagement, Context Dependency, Feedback Polarity & Promise, Language Style | LLM agents exhibit markedly different engagement depth, politeness/polarity patterns, and linguistic verbosity. |
+| **Conversation Evaluation** | User Satisfaction, Hallucination Awareness, Usefulness                           | Divergent hallucination awareness and satisfaction calibration despite comparable perceived usefulness.         |
+
+---
+
+### Dataset Structure & Usage (`RecLLMSim`)
+
+Each conversation is stored as a structured JSON file with turn-level dialogue history, hallucination flags, user preference profiles, and automated + human behavioral labels:
+
+```text
+RecLLMSim (branch: Human_Vs_Agent)/
+├── real_human_user/   # Real human task-oriented conversations
+├── human_exp_V2/      # Extended real human experimental conversations
+├── LLM_agent_user/    # Parallel conversations generated by LLM user agents
+├── RecUserSim/        # Open-source LLM user simulator framework
+├── user_behavior/     # Automated behavioral taxonomy labeling scripts
+└── statistics/        # Dataset statistics and comparative analysis code
+```
+
+```json
+{
+  "task_type": "trip_planning",
+  "task_context": "Scenario-specific task description",
+  "profile": "Structured user preference profile",
+  "history": [
+    { "role": "user", "content": "..." },
+    { "role": "assistant", "content": "...", "hallucination": false }
+  ],
+  "strategy_Vx": "Automated 10-dimension behavior labels",
+  "strategy_human_Vx": "Human-annotated behavior labels"
+}
+```
