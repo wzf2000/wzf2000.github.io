@@ -37,10 +37,23 @@ nav_order: 3
 
 {% if site.data.repositories.github_repos %}
 
-## GitHub Repositories
+## Research & Academic
 
 <div class="repositories d-flex flex-wrap flex-md-row flex-column align-items-stretch">
   {% for repo in site.data.repositories.github_repos %}
+    {% include repository/repo.liquid repository=repo %}
+  {% endfor %}
+</div>
+{% endif %}
+
+{% if site.data.repositories.github_engineering_repos %}
+
+---
+
+## Engineering & Open Source
+
+<div class="repositories d-flex flex-wrap flex-md-row flex-column align-items-stretch">
+  {% for repo in site.data.repositories.github_engineering_repos %}
     {% include repository/repo.liquid repository=repo %}
   {% endfor %}
 </div>

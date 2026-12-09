@@ -14,14 +14,24 @@ github_repos:
   - wzf2000/GAMER
   - wzf2000/PersTurnBench
   - wzf2000/MACRec
-  - wzf2000/Recommendability_DASFAA2024
   - wzf2000/RecLLMSim
-  - wzf2000/THULearning
+  - wzf2000/Recommendability_DASFAA2024
   - wzf2000/THUCS
+  - wzf2000/THULearning
+
+github_engineering_repos:
+  - wzf2000/PageNest
+  - wzf2000/MarkBridge
+  - wzf2000/PageNest-Compatibility
+  - wzf2000/wp-xp-core
+  - wzf2000/wordpress-live2d-mascot
+  - wzf2000/mathJax-block
+  - wzf2000/IR-music
+  - wzf2000/TomasuloSimulator
 
 github_repos_meta:
   wzf2000/GAMER:
-    description: "Understanding the Core (AAAI 2027): GAMER & the modular SeqRec framework for generative, sequential, and multi-behavior recommendation."
+    description: '[AAAI 2027] Official repository of "Understanding the Core: Generative Temporal-Hierarchical Behavior Modeling for Recommendation" (GAMER), ShortVideoAD benchmark, and the modular SeqRec framework.'
     language: Python
     language_color: "#3572A5"
     stars: 34
@@ -45,7 +55,7 @@ github_repos_meta:
     stars: 3
     forks: 0
   wzf2000/RecLLMSim:
-    description: "A dataset and simulator framework for task-oriented conversations (SIGIR-AP 2025)"
+    description: "A dataset for task-based recommendation conversation."
     language: Python
     language_color: "#3572A5"
     stars: 16
@@ -62,3 +72,51 @@ github_repos_meta:
     language_color: "#f34b7d"
     stars: 53
     forks: 10
+  wzf2000/PageNest:
+    description: "A reading-focused WordPress theme for technical notes and thoughtful writing."
+    language: CSS
+    language_color: "#563d7c"
+    stars: 0
+    forks: 0
+  wzf2000/MarkBridge:
+    description: "Write in Markdown. Edit in Gutenberg. Keep both in sync — a bidirectional Markdown bridge for WordPress."
+    language: JavaScript
+    language_color: "#f1e05a"
+    stars: 0
+    forks: 0
+  wzf2000/PageNest-Compatibility:
+    description: "Companion plugin for PageNest, providing comment notifications, Markdown editor compatibility, math rendering, and legacy site integration."
+    language: JavaScript
+    language_color: "#f1e05a"
+    stars: 0
+    forks: 0
+  wzf2000/wp-xp-core:
+    description: "WordPress experience ledger, levels, and bounded activity rewards"
+    language: PHP
+    language_color: "#4F5D95"
+    stars: 0
+    forks: 0
+  wzf2000/wordpress-live2d-mascot:
+    description: "为 WordPress 添加可切换、可互动的 Live2D 看板娘，支持角色管理、台词气泡、阅读暂停与自愿偏好同步。"
+    language: JavaScript
+    language_color: "#f1e05a"
+    stars: 0
+    forks: 0
+  wzf2000/mathJax-block:
+    description: "Wordpress plugin for the use of MathJax in block editor"
+    language: JavaScript
+    language_color: "#f1e05a"
+    stars: 0
+    forks: 0
+  wzf2000/IR-music:
+    description: "A project for Advanced Information Retrieval course, 2024 Spring in Tsinghua University."
+    language: TypeScript
+    language_color: "#3178c6"
+    stars: 0
+    forks: 0
+  wzf2000/TomasuloSimulator:
+    description: "A simple tomasulo simulator with gui."
+    language: C++
+    language_color: "#f34b7d"
+    stars: 0
+    forks: 0
