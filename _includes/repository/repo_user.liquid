@@ -1,14 +1,42 @@
-<div class="repo p-2 text-center">
-  <a href="https://github.com/{{ include.username }}">
-    <img
-      class="repo-img-light w-100"
-      alt="{{ include.username }}"
-      src="https://github-readme-stats.wzf2000.top/api/?username={{ include.username }}&theme={{ site.repo_theme_light }}&show_icons=true"
-    >
-    <img
-      class="repo-img-dark w-100"
-      alt="{{ include.username }}"
-      src="https://github-readme-stats.wzf2000.top/api/?username={{ include.username }}&theme={{ site.repo_theme_dark }}&show_icons=true"
-    >
+{% assign meta = site.data.repositories.github_users_meta[include.username] %}
+
+<div class="repo p-2">
+  <a
+    class="repo-card repo-user-card card hoverable text-decoration-none"
+    href="https://github.com/{{ include.username }}"
+    data-github-user="{{ include.username }}"
+  >
+    <div class="card-body d-flex align-items-center">
+      <img
+        class="repo-user-avatar rounded-circle mr-3"
+        src="https://github.com/{{ include.username }}.png?size=96"
+        alt="{{ include.username }}"
+        width="56"
+        height="56"
+        loading="lazy"
+      >
+      <div class="flex-grow-1 min-w-0">
+        <div class="d-flex align-items-center justify-content-between">
+          <div class="repo-card-title font-weight-bold text-truncate">
+            <i class="fa-brands fa-github mr-1"></i>
+            {% if meta.name %}{{ meta.name }}{% else %}{{ include.username }}{% endif %}
+            <span class="repo-user-handle ml-1">@{{ include.username }}</span>
+          </div>
+        </div>
+        {% if meta.bio %}
+          <p class="repo-card-desc mb-2 mt-1">{{ meta.bio }}</p>
+        {% endif %}
+        <div class="repo-card-meta d-flex flex-wrap align-items-center">
+          <span class="mr-3">
+            <i class="fa-solid fa-book-bookmark mr-1"></i>
+            <span class="js-gh-repos">{{ meta.public_repos | default: 0 }}</span> repos
+          </span>
+          <span>
+            <i class="fa-solid fa-users mr-1"></i>
+            <span class="js-gh-followers">{{ meta.followers | default: 0 }}</span> followers
+          </span>
+        </div>
+      </div>
+    </div>
   </a>
 </div>

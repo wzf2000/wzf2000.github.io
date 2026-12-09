@@ -3,7 +3,7 @@ layout: page
 title: MACRec
 description: A multi-agent collaborative framework for recommender systems
 img: assets/img/MACRec.png
-importance: 1
+importance: 4
 category: work
 related_publications: true
 ---

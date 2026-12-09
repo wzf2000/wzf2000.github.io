@@ -1,6 +1,13 @@
 github_users:
   - wzf2000
 
+github_users_meta:
+  wzf2000:
+    name: Zhefan Wang
+    bio: Ph.D. student at THUIR, Tsinghua University.
+    public_repos: 31
+    followers: 68
+
 repo_description_lines_max: 2
 
 github_repos:
@@ -11,3 +18,47 @@ github_repos:
   - wzf2000/RecLLMSim
   - wzf2000/THULearning
   - wzf2000/THUCS
+
+github_repos_meta:
+  wzf2000/GAMER:
+    description: "GAMER: Generative Augmentation and Multi-Level Behavior Modeling for Sequential Recommendation"
+    language: Python
+    language_color: "#3572A5"
+    stars: 34
+    forks: 2
+  wzf2000/PersTurnBench:
+    description: "Personalized Turn-Level User Conversation Satisfaction Benchmark"
+    language: Python
+    language_color: "#3572A5"
+    stars: 1
+    forks: 0
+  wzf2000/MACRec:
+    description: 'Source codes for paper "MACRec: A Multi-Agent Collaboration Framework for Recommendation" at SIGIR 2024'
+    language: Python
+    language_color: "#3572A5"
+    stars: 122
+    forks: 10
+  wzf2000/Recommendability_DASFAA2024:
+    description: 'Source codes for paper "To Recommend or Not: Recommendability Identification in Conversations with Pre-trained Language Models" at DASFAA 2024'
+    language: Python
+    language_color: "#3572A5"
+    stars: 3
+    forks: 0
+  wzf2000/RecLLMSim:
+    description: "A dataset and simulator framework for task-oriented conversations (SIGIR-AP 2025)"
+    language: Python
+    language_color: "#3572A5"
+    stars: 16
+    forks: 1
+  wzf2000/THULearning:
+    description: "清华大学小班辅导课件。"
+    language: C
+    language_color: "#555555"
+    stars: 2
+    forks: 0
+  wzf2000/THUCS:
+    description: "Some material for THUCS courses."
+    language: C++
+    language_color: "#f34b7d"
+    stars: 53
+    forks: 10

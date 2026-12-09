@@ -4,24 +4,43 @@
 {% else %}
   {% assign show_owner = true %}
 {% endif %}
+{% assign meta = site.data.repositories.github_repos_meta[include.repository] %}
 
-{% if site.data.repositories.repo_description_lines_max %}
-  {% assign max_lines = site.data.repositories.repo_description_lines_max %}
-{% else %}
-  {% assign max_lines = 2 %}
-{% endif %}
-
-<div class="repo p-2 text-center">
-  <a href="https://github.com/{{ include.repository }}">
-    <img
-      class="repo-img-light w-100"
-      alt="{{ include.repository }}"
-      src="https://github-readme-stats.wzf2000.top/api/pin/?username={{ repo_url[0] }}&repo={{ repo_url[1] }}&theme={{ site.repo_theme_light }}&show_owner={{ show_owner }}&description_lines_count={{ max_lines }}"
-    >
-    <img
-      class="repo-img-dark w-100"
-      alt="{{ include.repository }}"
-      src="https://github-readme-stats.wzf2000.top/api/pin/?username={{ repo_url[0] }}&repo={{ repo_url[1] }}&theme={{ site.repo_theme_dark }}&show_owner={{ show_owner }}&description_lines_count={{ max_lines }}"
-    >
+<div class="repo p-2">
+  <a
+    class="repo-card card hoverable text-decoration-none h-100"
+    href="https://github.com/{{ include.repository }}"
+    data-github-repo="{{ include.repository }}"
+  >
+    <div class="card-body d-flex flex-column justify-content-between">
+      <div>
+        <div class="repo-card-title font-weight-bold mb-1 text-truncate">
+          <i class="fa-solid fa-book-bookmark mr-1"></i>
+          {% if show_owner %}{{ include.repository }}{% else %}{{ repo_url[1] }}{% endif %}
+        </div>
+        <p class="repo-card-desc js-gh-desc mb-2">
+          {{ meta.description | default: 'View repository on GitHub.' }}
+        </p>
+      </div>
+      <div class="repo-card-meta d-flex align-items-center flex-wrap">
+        {% if meta.language %}
+          <span class="mr-3 d-inline-flex align-items-center">
+            <span
+              class="repo-lang-dot mr-1"
+              style="background-color: {{ meta.language_color | default: '#8b949e' }}"
+            ></span>
+            <span class="js-gh-lang">{{ meta.language }}</span>
+          </span>
+        {% endif %}
+        <span class="mr-3">
+          <i class="fa-regular fa-star mr-1"></i>
+          <span class="js-gh-stars">{{ meta.stars | default: 0 }}</span>
+        </span>
+        <span>
+          <i class="fa-solid fa-code-fork mr-1"></i>
+          <span class="js-gh-forks">{{ meta.forks | default: 0 }}</span>
+        </span>
+      </div>
+    </div>
   </a>
 </div>
