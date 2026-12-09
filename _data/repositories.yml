@@ -21,7 +21,7 @@ github_repos:
 
 github_repos_meta:
   wzf2000/GAMER:
-    description: "GAMER: Generative Augmentation and Multi-Level Behavior Modeling for Sequential Recommendation"
+    description: "Understanding the Core (AAAI 2027): GAMER & the modular SeqRec framework for generative, sequential, and multi-behavior recommendation."
     language: Python
     language_color: "#3572A5"
     stars: 34
