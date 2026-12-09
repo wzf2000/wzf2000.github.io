@@ -12,6 +12,10 @@
   url: https://sigir.org/
   color: "#926e42"
 
+"SIGIR-AP":
+  url: https://www.sigir-ap.org/
+  color: "#926e42"
+
 "CIKM":
   url: https://dl.acm.org/conference/cikm
   color: "#00509e"
@@ -19,3 +23,15 @@
 "DASFAA":
   url: https://www.dasfaa.net/
   color: "#467fbf"
+
+"WWW":
+  url: https://dl.acm.org/conference/www
+  color: "#007398"
+
+"AAAI":
+  url: https://aaai.org/
+  color: "#00369f"
+
+"ArXiv":
+  url: https://arxiv.org/
+  color: "#b31b1b"

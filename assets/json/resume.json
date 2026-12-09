@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Zhefan Wang",
-    "label": "Doctoral Student",
+    "label": "Ph.D. Student",
     "image": "assets/img/wzf.jpg",
     "email": "thuwzf2000@gmail.com",
     "phone": "(+86) 18757450116",
     "url": "https://wzf2000.github.io",
-    "summary": "A doctoral student in the Department of Computer Science and Technology, Tsinghua University. My research interests include large language models, recommender systems, and natural language processing.",
+    "summary": "Ph.D. student in the Department of Computer Science and Technology at Tsinghua University (THUIR Lab), advised by Prof. Min Zhang. Research interests include recommender systems, conversational AI, and large language models & agents.",
     "location": {
       "address": "Room 1-507, FIT Building, Tsinghua University",
       "postalCode": "100084",
@@ -22,45 +22,201 @@
       }
     ]
   },
-  "work": [],
-  "volunteer": [],
   "education": [
     {
       "institution": "Tsinghua University",
       "location": "Beijing, China",
       "url": "https://www.tsinghua.edu.cn",
       "area": "Department of Computer Science and Technology",
-      "studyType": "Bachelor",
-      "startDate": "2019-08-01",
-      "endDate": "2023-07-01",
-      "courses": ["Artificial Intelligence", "Artificial Neural Networks", "Information Retrieval"]
+      "studyType": "Ph.D. Student",
+      "startDate": "2023-07-01",
+      "endDate": "",
+      "courses": [
+        "Advisor: Prof. Min Zhang (Information Retrieval Lab, THUIR)",
+        "GPA: 3.90 / 4.00",
+        "Research Focus: Recommender Systems, Conversational AI, Large Language Models & Agents"
+      ]
     },
     {
       "institution": "Tsinghua University",
       "location": "Beijing, China",
       "url": "https://www.tsinghua.edu.cn",
       "area": "Department of Computer Science and Technology",
-      "studyType": "Doctoral",
-      "startDate": "2023-08-01",
-      "endDate": "now",
-      "courses": ["Computational Linguistics", "Advanced Machine Learning", "Computer Vision"]
+      "studyType": "Bachelor of Engineering",
+      "startDate": "2019-09-01",
+      "endDate": "2023-06-01",
+      "courses": [
+        "GPA: 3.91 / 4.00 (Postgraduate Recommendation Rank: 10 / 215)",
+        "Core Courses: Data Structures, Introduction to Artificial Intelligence, Artificial Neural Networks, Information Retrieval, Probability and Mathematical Statistics"
+      ]
     }
   ],
-  "awards": [],
-  "certificates": [],
-  "publications": [],
-  "skills": [
+  "work": [
     {
-      "name": "Python",
-      "level": "Master",
-      "icon": "fa-solid fa-hashtag",
-      "keywords": ["Django", "PyTorch"]
+      "name": "Kuaishou Technology",
+      "location": "Beijing, China",
+      "position": "Algorithm Intern, Commercialization Fine-Ranking Team",
+      "url": "https://www.kuaishou.com",
+      "startDate": "2025-06-01",
+      "endDate": "2025-11-01",
+      "summary": "Generative recommendation and temporal-hierarchical behavior modeling for short-video advertising.",
+      "highlights": [
+        "Proposed and implemented GAMER, a generative recommendation framework that utilizes play and click histories to retrieve ads likely to convert (accepted by AAAI 2027).",
+        "Consolidated each user-item interaction chain into its deepest behavior in chronological order, designed Temporal-Hierarchical Attention (T-Hier Attention) to adjust attention weights by behavior level, and introduced sequence augmentation strategies.",
+        "Co-constructed and open-sourced the short-video advertising dataset ShortVideoAD; on semantic-ID conversion retrieval, GAMER outperformed the strongest baseline MBGen by 22.13% in HR@10 and 33.73% in NDCG@10."
+      ]
     },
     {
-      "name": "C/C++",
-      "level": "Master",
+      "name": "Meituan",
+      "location": "Beijing, China",
+      "position": "Algorithm Strategy Intern, Autonomous Delivery Department",
+      "url": "https://www.meituan.com",
+      "startDate": "2022-06-01",
+      "endDate": "2022-08-01",
+      "summary": "Obstacle prediction algorithms for autonomous delivery.",
+      "highlights": [
+        "Participated in obstacle prediction research for autonomous delivery, adapting self-supervised masked modeling methods from NLP and CV to the obstacle prediction task."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "PersTurnBench: Personalized Turn-Level Conversation Satisfaction Evaluation (arXiv 2026)",
+      "summary": "Turn-level personalized conversation satisfaction evaluator and benchmark for AI assistants.",
+      "highlights": [
+        "Built a turn-level conversation satisfaction evaluator and the PersTurnBench benchmark to evaluate personalized user satisfaction in AI assistant interactions.",
+        "Introduced user memory and score calibration mechanisms so models can evaluate individual responses conditioned on user-specific preferences and interaction history."
+      ],
+      "startDate": "2026",
+      "endDate": "2026",
+      "url": "https://github.com/wzf2000/PersTurnBench"
+    },
+    {
+      "name": "Human vs. Agent: Comparative Study of Real Users and LLM-Simulated Users (SIGIR-AP 2025)",
+      "summary": "Systematic empirical comparison between real human users and LLM-based user simulation agents.",
+      "highlights": [
+        "Systematically compared real users and LLM-simulated users under identical task-oriented conversation conditions to uncover behavioral discrepancies.",
+        "Constructed a multi-dimensional analysis framework covering conversation strategy, interaction style, and conversation evaluation to guide user-simulator modeling and benchmarking."
+      ],
+      "startDate": "2025",
+      "endDate": "2025",
+      "url": "https://github.com/wzf2000/RecLLMSim/tree/Human_Vs_Agent"
+    },
+    {
+      "name": "StepTool: Multi-Step Tool Usage via Step-Grained Reinforcement Learning (CIKM 2025)",
+      "summary": "Step-grained reinforcement learning framework for multi-step LLM tool usage.",
+      "highlights": [
+        "Co-proposed StepTool to address complex multi-step tool invocation challenges in large language models.",
+        "Combined fine-grained reward shaping with multi-step policy optimization to provide direct learning signals for intermediate tool-use steps."
+      ],
+      "startDate": "2025",
+      "endDate": "2025",
+      "url": "https://github.com/yuyq18/StepTool"
+    },
+    {
+      "name": "MACRec: A Multi-Agent Collaboration Framework for Recommendation (SIGIR 2024)",
+      "summary": "LLM-based multi-agent collaborative framework for diverse recommendation tasks.",
+      "highlights": [
+        "Co-built an LLM-based multi-agent collaboration framework enabling specialized agents to jointly solve complex recommendation tasks.",
+        "Supported rating prediction, sequential recommendation, conversational recommendation, and explanation generation as a general collaborative paradigm for RecSys agents."
+      ],
+      "startDate": "2024",
+      "endDate": "2024",
+      "url": "https://github.com/wzf2000/MACRec"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Outstanding Graduate of Tsinghua University",
+      "date": "2023-06",
+      "awarder": "Tsinghua University"
+    },
+    {
+      "title": "Second Prize, Beijing Division (Group A), Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM)",
+      "date": "2022-10",
+      "awarder": "China Society for Industrial and Applied Mathematics"
+    },
+    {
+      "title": "Friends of Tsinghua – Lingjun Linghang Scholarship (Comprehensive Excellence Award)",
+      "date": "2022-09",
+      "awarder": "Tsinghua University"
+    },
+    {
+      "title": "Five-Star Bauhinia Volunteer",
+      "date": "2022-06",
+      "awarder": "Tsinghua University"
+    },
+    {
+      "title": "Silver Award Social Practice Team (DCST – IIIS Joint Team)",
+      "date": "2021-09",
+      "awarder": "Tsinghua University"
+    },
+    {
+      "title": "Friends of Tsinghua – ICBC Scholarship (Comprehensive Excellence Award)",
+      "date": "2021-09",
+      "awarder": "Tsinghua University"
+    },
+    {
+      "title": "Friends of Tsinghua – Toyota Scholarship (Academic Excellence Award)",
+      "date": "2020-09",
+      "awarder": "Tsinghua University"
+    },
+    {
+      "title": "Silver Medal, National Olympiad in Informatics (NOI) Invitational Competition",
+      "date": "2018-08",
+      "awarder": "China Computer Federation (CCF)"
+    },
+    {
+      "title": "Gold Medal, National Olympiad in Informatics (NOI) Winter Camp",
+      "date": "2018-01",
+      "awarder": "China Computer Federation (CCF)"
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Learning Development Center, Tsinghua University",
+      "location": "Beijing, China",
+      "position": "Volunteer & Committee Member",
+      "url": "https://www.tsinghua.edu.cn",
+      "startDate": "2020-10-01",
+      "endDate": "2025-06-01",
+      "summary": "Academic Q&A volunteer tutoring and team coordination at Tsinghua Learning Development Center."
+    },
+    {
+      "organization": "Department of Computer Science and Technology, Tsinghua University",
+      "location": "Beijing, China",
+      "position": "Director of Publicity Center",
+      "url": "https://www.cs.tsinghua.edu.cn",
+      "startDate": "2022-06-01",
+      "endDate": "2023-06-01",
+      "summary": "Led departmental publicity initiatives and student media operations."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming Languages",
+      "level": "Proficient",
+      "icon": "fa-solid fa-code",
+      "keywords": ["Python", "C/C++", "JavaScript", "TypeScript", "SQL", "Shell"]
+    },
+    {
+      "name": "Frameworks & Tools",
+      "level": "Proficient",
+      "icon": "fa-solid fa-wrench",
+      "keywords": ["PyTorch", "Transformers", "vLLM", "Django", "Linux", "Docker", "Git"]
+    },
+    {
+      "name": "Technical Areas",
+      "level": "Research Focus",
       "icon": "fa-solid fa-hashtag",
-      "keywords": ["STL", "Qt"]
+      "keywords": [
+        "LLMs & Multi-Agent Systems",
+        "Memory Systems",
+        "Reinforcement Learning & Tool Use",
+        "Generative Recommendation & Sequential Modeling",
+        "User Simulation & Conversational AI",
+        "Information Retrieval"
+      ]
     }
   ],
   "languages": [
@@ -77,11 +233,19 @@
   ],
   "interests": [
     {
-      "name": "Computer Science",
+      "name": "Research Interests",
       "icon": "fa-solid fa-tag",
-      "keywords": ["Recommendation Systems", "Information Retrieval", "Artificial Intelligence", "Natural Language Processing"]
+      "keywords": [
+        "Recommender Systems",
+        "Conversational AI",
+        "Large Language Models & Agents",
+        "Generative Recommendation",
+        "User Simulation",
+        "Information Retrieval"
+      ]
     }
   ],
-  "references": [],
-  "projects": []
+  "certificates": [],
+  "publications": [],
+  "references": []
 }

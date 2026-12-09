@@ -4,6 +4,8 @@ github_users:
 repo_description_lines_max: 2
 
 github_repos:
+  - wzf2000/GAMER
+  - wzf2000/PersTurnBench
   - wzf2000/MACRec
   - wzf2000/Recommendability_DASFAA2024
   - wzf2000/RecLLMSim
