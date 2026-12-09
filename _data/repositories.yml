@@ -14,6 +14,7 @@ github_repos:
   - wzf2000/GAMER
   - wzf2000/PersTurnBench
   - wzf2000/MACRec
+  - yuyq18/StepTool
   - wzf2000/RecLLMSim
   - wzf2000/Recommendability_DASFAA2024
   - wzf2000/THUCS
@@ -48,6 +49,12 @@ github_repos_meta:
     language_color: "#3572A5"
     stars: 122
     forks: 10
+  yuyq18/StepTool:
+    description: 'Source codes for paper "StepTool: Enhancing Multi-Step Tool Usage in LLMs via Step-Grained Reinforcement Learning" at CIKM 2025'
+    language: Python
+    language_color: "#3572A5"
+    stars: 37
+    forks: 4
   wzf2000/Recommendability_DASFAA2024:
     description: 'Source codes for paper "To Recommend or Not: Recommendability Identification in Conversations with Pre-trained Language Models" at DASFAA 2024'
     language: Python
